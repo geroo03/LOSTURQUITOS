@@ -4,6 +4,7 @@ import { DEFAULT_TAGLINE, WHATSAPP_DISPLAY, waLink } from '../../lib/config';
 import { FeaturedCarousel } from '../FeaturedCarousel';
 import { PriceListButton } from '../PriceListButton';
 import { CategorySections, sectionId } from '../CategorySections';
+import { CombosSection } from '../CombosSection';
 
 interface Props {
   products: Product[];
@@ -194,6 +195,9 @@ export function HomeView({
           <span className="material-symbols-outlined text-norte">arrow_forward</span>
         </button>
       )}
+
+      {/* Combos de temporada (se ocultan solos cuando termina cada promo) */}
+      <CombosSection />
 
       {/* 2. Carrusel de ofertas y destacados (arriba, para que se vea sin scrollear de más) */}
       <FeaturedCarousel products={spotlight} onOpen={onSelectProduct} onAdd={onAddToCart} onSeeAll={onGoToCatalog} />
