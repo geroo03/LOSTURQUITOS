@@ -27,15 +27,15 @@ export const COMBO_CONDITIONS = [
 
 export const COMBOS: Combo[] = [
   {
-    id: 'pimenton-10-1',
+    id: 'condimentos-10-1',
     title: 'Combo condimentos',
-    highlight: 'Llevá 10 kg de pimentón y 1 kg es de regalo',
-    description: 'Y completá tu pedido con el resto de los condimentos, por kilo.',
-    products: ['Pimentón', 'Orégano', 'Provenzal', 'Condimento para pizza', 'Ají cayena'],
+    highlight: 'Llevá 10 kg y 1 kg es de regalo',
+    description: 'En todos los condimentos y especias, Alicante y Especial. Son 10 kg de un mismo producto.',
+    products: ['Pimentón', 'Orégano', 'Comino', 'Provenzal', 'Pimienta', 'Chimichurri', 'Ají', 'Y todas las especias'],
     image: '/promos/pimenton.webp',
     from: '2026-12-01',
     to: '2026-12-05',
-    whatsappText: 'Hola Karim, quiero la promo 10 + 1 de pimentón (10 kg + 1 kg de regalo).',
+    whatsappText: 'Hola Karim, quiero la promo 10 + 1 en condimentos (10 kg + 1 kg de regalo). El condimento que quiero es: ',
   },
   {
     id: 'pan-dulce',
