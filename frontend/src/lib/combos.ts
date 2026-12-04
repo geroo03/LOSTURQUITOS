@@ -33,8 +33,8 @@ export const COMBOS: Combo[] = [
     description: 'En todos los condimentos y especias, Alicante y Especial. Son 10 kg de un mismo producto.',
     products: ['Pimentón', 'Orégano', 'Comino', 'Provenzal', 'Pimienta', 'Chimichurri', 'Ají', 'Y todas las especias'],
     image: '/promos/pimenton.webp',
-    from: '2026-12-01',
-    to: '2026-12-05',
+    from: '2026-12-04',
+    to: '2026-12-31',
     whatsappText: 'Hola Karim, quiero la promo 10 + 1 en condimentos (10 kg + 1 kg de regalo). El condimento que quiero es: ',
   },
   {
@@ -44,8 +44,8 @@ export const COMBOS: Combo[] = [
     description: 'Con nueces, pasas de uva y chips de chocolate para completar tu pan dulce.',
     products: ['Frutas abrillantadas', 'Nueces', 'Pasas de uva', 'Chips de chocolate'],
     image: '/promos/frutas.webp',
-    from: '2026-12-05',
-    to: '2026-12-10',
+    from: '2026-12-04',
+    to: '2026-12-31',
     whatsappText: 'Hola Karim, quiero el combo pan dulce (frutas abrillantadas, nueces, pasas y chips).',
   },
   {
@@ -55,8 +55,8 @@ export const COMBOS: Combo[] = [
     description: 'Con almendras, mix de frutos secos, granola, pistachos, avellanas y pasas de uva.',
     products: ['Nueces', 'Almendras', 'Mix de frutos secos', 'Granola', 'Pistachos', 'Avellanas', 'Pasas de uva'],
     image: '/promos/nueces.webp',
-    from: '2026-12-10',
-    to: '2026-12-15',
+    from: '2026-12-04',
+    to: '2026-12-31',
     whatsappText: 'Hola Karim, quiero el combo mesa navideña (nueces, almendras y frutos secos).',
   },
 ];
